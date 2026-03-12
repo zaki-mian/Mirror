@@ -1,0 +1,11 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const questions_controller_1 = require("../controllers/questions.controller");
+const auth_middleware_1 = require("../middleware/auth.middleware");
+const router = (0, express_1.Router)();
+router.get('/', auth_middleware_1.authenticateToken, questions_controller_1.getAllQuestions);
+router.post('/', auth_middleware_1.authenticateToken, questions_controller_1.createQuestion);
+router.get('/daily', auth_middleware_1.authenticateToken, questions_controller_1.getDailyQuestion);
+router.post('/:questionId/answer', auth_middleware_1.authenticateToken, questions_controller_1.submitAnswer);
+exports.default = router;

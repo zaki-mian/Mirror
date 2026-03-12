@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mirror-config
+data:
+  POSTGRES_USER: "mirror_user"
+  POSTGRES_DB: "mirror_db"
+  NODE_ENV: "production"
+  API_PORT: "4000"
+  ML_PORT: "8000"

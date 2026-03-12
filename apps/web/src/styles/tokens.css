@@ -1,0 +1,105 @@
+/* ─── MIRROR DESIGN TOKENS ─── */
+/* Centralized design system for consistent theming */
+
+:root {
+    /* ─── Colors ─── */
+    --mirror-bg: #030712;
+    --mirror-bg-elevated: rgba(255, 255, 255, 0.015);
+    --mirror-bg-hover: rgba(255, 255, 255, 0.03);
+    --mirror-bg-active: rgba(255, 255, 255, 0.06);
+    --mirror-border: rgba(255, 255, 255, 0.06);
+    --mirror-border-subtle: rgba(255, 255, 255, 0.04);
+
+    /* Text */
+    --mirror-text-primary: #ffffff;
+    --mirror-text-secondary: #94a3b8; /* slate-400 */
+    --mirror-text-muted: #64748b; /* slate-500 */
+    --mirror-text-dim: #475569; /* slate-600 */
+
+    /* Accents */
+    --mirror-accent-indigo: #818cf8;
+    --mirror-accent-purple: #a78bfa;
+    --mirror-accent-pink: #f472b6;
+    --mirror-accent-emerald: #34d399;
+    --mirror-accent-amber: #fbbf24;
+    --mirror-accent-cyan: #22d3ee;
+    --mirror-accent-rose: #fb7185;
+
+    /* ─── Typography ─── */
+    --mirror-font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --mirror-font-mono: 'SF Mono', 'Fira Code', 'Cascadia Code', monospace;
+
+    /* ─── Spacing ─── */
+    --mirror-container: 48rem; /* max-w-3xl */
+    --mirror-container-sm: 32rem; /* max-w-2xl */
+    --mirror-px: 1.5rem;
+    --mirror-py: 2rem;
+    --mirror-radius-sm: 0.5rem;
+    --mirror-radius: 0.75rem;
+    --mirror-radius-lg: 1rem;
+    --mirror-radius-xl: 1.5rem;
+
+    /* ─── Shadows ─── */
+    --mirror-glow-indigo: 0 0 30px rgba(99, 102, 241, 0.08);
+    --mirror-glow-purple: 0 0 30px rgba(139, 92, 246, 0.08);
+    --mirror-glow-pink: 0 0 30px rgba(236, 72, 153, 0.08);
+
+    /* ─── Transitions ─── */
+    --mirror-transition: 200ms ease;
+    --mirror-transition-slow: 500ms ease;
+
+    /* ─── Z-Index ─── */
+    --mirror-z-base: 10;
+    --mirror-z-nav: 40;
+    --mirror-z-modal: 50;
+    --mirror-z-toast: 60;
+    --mirror-z-overlay: 100;
+}
+
+/* ─── BASE STYLES ─── */
+body {
+    font-family: var(--mirror-font);
+    background-color: var(--mirror-bg);
+    color: var(--mirror-text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Selection */
+::selection {
+    background: rgba(99, 102, 241, 0.3);
+    color: white;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* Focus visible for accessibility */
+:focus-visible {
+    outline: 2px solid var(--mirror-accent-indigo);
+    outline-offset: 2px;
+    border-radius: var(--mirror-radius-sm);
+}
+
+/* Hide focus ring for mouse users */
+:focus:not(:focus-visible) {
+    outline: none;
+}

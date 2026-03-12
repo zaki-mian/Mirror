@@ -1,0 +1,22 @@
+{
+    "name": "Mirror",
+    "short_name": "Mirror",
+    "description": "A behavioral trust network where authenticity is measured, not curated.",
+    "start_url": "/dashboard",
+    "display": "standalone",
+    "background_color": "#030712",
+    "theme_color": "#030712",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "/vite.svg",
+            "sizes": "any",
+            "type": "image/svg+xml"
+        }
+    ],
+    "categories": [
+        "lifestyle",
+        "health",
+        "social"
+    ]
+}
